@@ -6,7 +6,7 @@
 * [プログラム](https://github.com/yoshida1983/protc2025/wiki/%E6%97%A5%E7%A8%8B)
 
 ## 講義資料
-1. [プロテオミクス](url)
+1. [プロテオミクス](https://drive.google.com/file/d/12rkzxm1LbwC1Jlp3HUkRiTWnkOspCoK8/view?usp=drive_link)
 2. [質量分析](url)
 3. [機能プロテオミクス](url)
 4. [データ処理](url)
