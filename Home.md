@@ -7,10 +7,10 @@
 
 ## 講義資料
 1. [プロテオミクス](https://drive.google.com/file/d/12rkzxm1LbwC1Jlp3HUkRiTWnkOspCoK8/view?usp=drive_link)
-2. [質量分析](url)
-3. [機能プロテオミクス](url)
-4. [データ処理](url)
-5. [データ解析](url)
+2. [質量分析](https://drive.google.com/file/d/1JcOaR_sFG0-Wx3FCB9FS8zlNYhmURkEj/view?usp=drive_link)
+3. [機能プロテオミクス](https://drive.google.com/file/d/1OqG4FhPiEPZjh9zbdyEow7eXYQjZUDu8/view?usp=drive_link)
+4. [データ処理](https://drive.google.com/file/d/1d4O46g_n0r95FIsVx2ktIIyj--5H0PY-/view?usp=drive_link)
+5. [データ解析](https://drive.google.com/file/d/11lUZVq8B7K6-2lay35dWAYOjAc9tb6Bw/view?usp=drive_link)
 
 ### 講義資料およびコースで取得した解析データついての注意事項
 * 使用する講義資料および本コースで取得した解析データの著作権は基礎生物学研究所に帰属します。お問い合わせは吉田特任准教授まで。
