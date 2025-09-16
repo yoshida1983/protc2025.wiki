@@ -26,5 +26,5 @@
 * [練習用データ](url)
 
 ### R演習
-* [R入門](url)
+* [R入門](https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/2_R.pdf)
 * [演習用コード](url)
