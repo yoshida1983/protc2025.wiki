@@ -39,4 +39,7 @@
 * [RStudio](https://posit.co/download/rstudio-desktop/)
 * [Cytoscape](https://cytoscape.org/)
 
+## 演習問題
+* [演習問題](url)
+
 ## 参考書等
