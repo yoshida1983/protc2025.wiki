@@ -6,33 +6,77 @@
 
 ## RStudioに移動
 * ディレクトリの確認
-
-getwd()<br>
-
+```r
+getwd()
+```
 * （必要に応じて）ディレクトリの移動
-
-setwd(　ここにディレクトリを入力　)<br>
-
+```r
+setwd(　ここにディレクトリを入力　)
+```
 * 【左下】Rマークの右の現ディレクトリを確認
 * 【右下】「Files」から、csvファイルが、同じディレクトリにあることを確認
 
 ## csvファイルの結合
-### パッケージの読み込み
-library(dplyr)<br>
-library(readr)<br>
+* パッケージの読み込み
+```r
+library(dplyr)
+library(readr)
 library(purrr)
-
-### csvファイルをリスト化
+```
+* csvファイルをリスト化
+```r
 files <- c("**サンプル名1**.csv", "**サンプル名2**.csv", "**サンプル名3**.csv", "**サンプル名4**.csv", "**サンプル名5**.csv", "**サンプル名6**.csv", "**サンプル名7**.csv", "**サンプル名8**.csv")
-
-### csvファイルの読み込み→リスト化
+```
+* csvファイルの読み込み→リスト化
+```r
 dfs <- lapply(files, read_csv)
-
-### ファイルを「Accession」列で結合
+```
+* ファイルを「Accession」列で結合
+```r
 merged <- reduce(dfs, full_join, by = "Accession")
-
-### 空欄（NA）を0で置換
+```
+* 空欄（NA）を0で置換
+```r
 merged[is.na(merged)] <- 0
-
-### 行頭を確認
+```
+* 行頭を確認
+```r
 head(merged)
+```
+* ファイルのダウンロード（ファイル名は任意）
+```r
+write.csv(merged, file = "merged_proteome.csv", row.names = FALSE)
+```
+## Venn図でサンプル間比較
+* パッケージの読み込み
+```r
+library(VennDIagram)
+```
+* サンプルごとのタンパク質をそれぞれ指定（Score > 0）
+```r
+set1 <- merged$Accession[merged$ScoreA > 0]
+set2 <- merged$Accession[merged$ScoreB > 0]
+```
+以下略
+
+* Venn図の描画（サンプル数に合わせて適宜修正）
+```r
+venn.plot <- venn.diagram(
+  x = list(
+    Set1 = set1,
+    Set2 = set2,
+    Set3 = set3,
+    Set4 = set4
+  ),
+  filename = NULL,  # Keep in memory for display
+  fill = c("skyblue", "pink1", "mediumorchid", "lightgreen"),
+  alpha = 0.5,
+  cex = 1.2,
+  cat.cex = 1.2,
+  cat.col = c("blue", "red", "purple", "darkgreen"),
+  main = "Proteome Overlap (4 sets)"
+)
+
+grid.newpage()
+grid.draw(venn.plot)
+```
