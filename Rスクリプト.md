@@ -117,3 +117,46 @@ ggplot(pca_df, aes(x = PC1, y = PC2, color = Sample, label = Sample)) +
     y = paste0("PC2 (", round(summary(pca_res)$importance[2,2]*100, 1), "%)")
   )
 ```
+## 階層的クラスタリング
+* マトリックス（数値だけの行列）に変換
+```r
+mat <- merged %>%
+  tibble::column_to_rownames("Accession") %>% 
+  as.matrix()
+
+mat_log <- log2(mat + 1)
+```
+* 階層的クラスタリングの図示
+```r
+library(pheatmap)
+
+pheatmap(
+  mat_log,
+  scale = "row",                       # row-wise z-score (pattern重視)
+  clustering_distance_rows = "correlation",
+  clustering_distance_cols  = "correlation",
+  clustering_method = "average",
+  show_rownames = FALSE
+)
+```
+* 階層的クラスタリングの図示（2回以上検出）
+```r
+# 検出数でフィルタ（>=2 サンプルで検出など）
+det_cnt <- rowSums(mat > 0, na.rm = TRUE)
+mat_log <- mat_log[det_cnt >= 2, , drop = FALSE]
+
+# 行の分散ゼロを除外（zスコアでNaN回避）
+row_sd <- apply(mat_log, 1, sd, na.rm = TRUE)
+mat_log <- mat_log[row_sd > 0, , drop = FALSE]
+
+# オプション：行方向 z-score（パターン重視）
+# 欠損が出たら灰色で表示
+pheatmap(mat_log,
+         scale = "row",
+         clustering_distance_rows = "correlation",
+         clustering_distance_cols  = "correlation",
+         clustering_method = "average",
+         show_rownames = FALSE,
+         na_col = "grey90",
+         annotation_row = data.frame(Detected = det_cnt[rownames(mat_log)]))
+```
