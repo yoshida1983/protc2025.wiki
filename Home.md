@@ -44,4 +44,17 @@
 ## 演習問題
 * [演習問題](https://github.com/yoshida1983/protc2025/wiki/%E6%BC%94%E7%BF%92%E5%95%8F%E9%A1%8C)
 
-## 参考書等
+## 参考文献／リンク
+### 参考文献
+* [Larance, M., Lamond, A. Multidimensional proteomics for cell biology. Nat Rev Mol Cell Biol 16, 269–280 (2015).](https://doi.org/10.1038/nrm3970)
+
+### 参考リンク
+* [HUPO](https://www.hupo.org/)
+* [日本プロテオーム学会](https://jhupo.org/)
+* [日本質量分析学会](https://www.mssj.jp/)
+####
+* [Human Protein Atlas](https://www.proteinatlas.org/)
+* [Arabidopsis Thaliana Expression Atlas](https://athena.proteomics.wzw.tum.de/master_arabidopsisshiny/)
+* [GENEONTOLOGY](https://geneontology.org/)
+### 参考教材
+* [EMBL-EBI Training “Proteomics bioinformatics"](https://www.ebi.ac.uk/training/events/proteomics-bioinformatics/)
