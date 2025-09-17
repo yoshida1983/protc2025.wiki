@@ -21,6 +21,9 @@
 * [プロトコル](https://github.com/yoshida1983/protc2025/blob/main/%E3%82%BF%E3%83%B3%E3%83%91%E3%82%AF%E8%B3%AA%E6%8A%BD%E5%87%BAv2-1_%E5%8D%B0%E5%88%B7%E9%85%8D%E5%B8%83%E7%94%A8.pdf)
 
 ## データ解析実習
+### 解析データ
+* [解析データ](https://sites.google.com/nibb.ac.jp/protc-2025/%E3%83%9B%E3%83%BC%E3%83%A0)
+
 ### R演習
 * [R入門（基生研GITC講義資料）](https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/2_R.pdf)
 * [演習用コード](url)
