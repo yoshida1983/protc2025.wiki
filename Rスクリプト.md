@@ -80,3 +80,5 @@ venn.plot <- venn.diagram(
 grid.newpage()
 grid.draw(venn.plot)
 ```
+### 【参考】Rにおける色指定
+* [統計グラフの色（三重大学名誉教授 奥村晴彦 先生）](https://okumuralab.org/~okumura/stat/colors.html?utm_source=chatgpt.com)
