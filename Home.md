@@ -26,7 +26,7 @@
 
 ### R演習
 * [R入門（基生研GITC講義資料）](https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/2_R.pdf)
-* [演習用コード](url)
+* [演習用スクリプト](url)
 
 ### Webツール
 * [DAVID](https://davidbioinformatics.nih.gov/home.jsp)
