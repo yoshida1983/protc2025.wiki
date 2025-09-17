@@ -33,3 +33,8 @@
 * [PANTHER](https://pantherdb.org/)
 * [ShinyGO](https://bioinformatics.sdstate.edu/go/)
 * [STRING](https://string-db.org/)
+
+### ソフトウェア／アプリケーション
+* [R Project](https://www.r-project.org/)
+* [RStudio](https://posit.co/download/rstudio-desktop/)
+* [Cytoscape](https://cytoscape.org/)
