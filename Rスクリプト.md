@@ -82,3 +82,38 @@ grid.draw(venn.plot)
 ```
 ### 【参考】Rにおける色指定
 * [統計グラフの色（三重大学名誉教授 奥村晴彦 先生）](https://okumuralab.org/~okumura/stat/colors.html?utm_source=chatgpt.com)
+## PCA解析
+* Log変換
+```r
+# Log2-transform first (add +1 to avoid log(0))
+log_data <- log2(merged %>% select(-Accession) + 1)
+```
+* 行／列の変換（入れ換え）
+```r
+# Transpose so rows = samples
+log_data_t <- t(as.matrix(log_data))
+rownames(log_data_t) <- colnames(merged)[-1]
+```
+* 分散をそろえてPCAを実行
+```r
+# PCA with scaling (recommended if raw intensity differences are huge)
+pca_res <- prcomp(log_data_t, center = TRUE, scale. = TRUE)
+summary(pca_res)
+```
+* PCA結果の図示
+```r
+library(ggplot2)
+
+pca_df <- as.data.frame(pca_res$x)
+pca_df$Sample <- rownames(pca_res$x)
+
+ggplot(pca_df, aes(x = PC1, y = PC2, color = Sample, label = Sample)) +
+  geom_point(size = 4) +
+  geom_text(vjust = -1.2, size = 4) +
+  theme_minimal() +
+  labs(
+    title = "PCA of Proteome Data (log2 + scaled)",
+    x = paste0("PC1 (", round(summary(pca_res)$importance[2,1]*100, 1), "%)"),
+    y = paste0("PC2 (", round(summary(pca_res)$importance[2,2]*100, 1), "%)")
+  )
+```
