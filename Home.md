@@ -40,6 +40,6 @@
 * [Cytoscape](https://cytoscape.org/)
 
 ## 演習問題
-* [演習問題](url)
+* [演習問題](https://github.com/yoshida1983/protc2025/wiki/%E6%BC%94%E7%BF%92%E5%95%8F%E9%A1%8C)
 
 ## 参考書等
