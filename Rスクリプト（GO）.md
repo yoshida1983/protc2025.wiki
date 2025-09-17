@@ -29,26 +29,18 @@ library(org.At.tair.db)
 ```r
 proteins_df <- read_csv("**ファイル名**.csv")
 ```
-* csvファイルの読み込み→リスト化
+* ベクトルに変換
 ```r
-dfs <- lapply(files, read_csv)
+proteins_of_interest <- unique(proteins_df$AGI)
+head(proteins_of_interest)
 ```
-* ファイルを「Accession」列で結合
+* 背景集合を読み込み
 ```r
-merged <- reduce(dfs, full_join, by = "Accession")
+bg_df <- read_csv("background_proteinss.csv")
+universe_bg <- unique(bg_df$AGI)
+head(universe_bg)
 ```
-* 空欄（NA）を0で置換
-```r
-merged[is.na(merged)] <- 0
-```
-* 行頭を確認
-```r
-head(merged)
-```
-* ファイルのダウンロード（ファイル名は任意）
-```r
-write.csv(merged, file = "merged_proteome.csv", row.names = FALSE)
-```
+
 ## Venn図でサンプル間比較
 * パッケージの読み込み
 ```r
