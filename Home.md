@@ -58,3 +58,4 @@
 * [GENEONTOLOGY](https://geneontology.org/)
 ### 参考教材
 * [EMBL-EBI Training “Proteomics bioinformatics"](https://www.ebi.ac.uk/training/events/proteomics-bioinformatics/)
+* [実験医学2023年7月号 いま知りたい!!『近接依存性標識法が拓く相互作用解析の新時代』](https://www.yodosha.co.jp/jikkenigaku/book/9784758125697/index.html)
