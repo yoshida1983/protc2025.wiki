@@ -30,3 +30,4 @@
 
 ### Webツール
 * [DAVID](https://davidbioinformatics.nih.gov/home.jsp)
+* [PANTHER](https://pantherdb.org/)
