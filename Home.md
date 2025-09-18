@@ -26,7 +26,7 @@
 
 ### R演習
 * [R入門（基生研GITC講義資料）](https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/2_R.pdf)
-* [R練習](url)
+* [R練習](https://github.com/yoshida1983/protc2025/wiki/R%E7%B7%B4%E7%BF%92%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88)
 * [演習用スクリプト（PCA, クラスタリング）](https://github.com/yoshida1983/protc2025/wiki/R%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88)
 * [演習用スクリプト（GO）](https://github.com/yoshida1983/protc2025/wiki/R%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%EF%BC%88GO%EF%BC%89)
 
