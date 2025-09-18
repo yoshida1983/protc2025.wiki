@@ -43,6 +43,7 @@
 
 ## 演習問題
 * [演習問題](https://github.com/yoshida1983/protc2025/wiki/%E6%BC%94%E7%BF%92%E5%95%8F%E9%A1%8C)
+* [発展演習](https://github.com/yoshida1983/protc2025/wiki/%E7%99%BA%E5%B1%95%E6%BC%94%E7%BF%92)
 
 ## 参考文献／リンク／教材
 ### 参考文献
