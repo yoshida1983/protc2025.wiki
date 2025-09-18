@@ -3,3 +3,4 @@
 - [日程](https://github.com/yoshida1983/protc2025/wiki/%E6%97%A5%E7%A8%8B)
 - R演習
   - [R練習スクリプト](https://github.com/yoshida1983/protc2025/wiki/R%E7%B7%B4%E7%BF%92%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88)
+  - [演習PCA, クラスタリング](https://github.com/yoshida1983/protc2025/wiki/R%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%EF%BC%88PCA,-%E3%82%AF%E3%83%A9%E3%82%B9%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B0%EF%BC%89)
