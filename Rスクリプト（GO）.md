@@ -24,7 +24,7 @@ setwd(　ここにディレクトリを入力　)
 * パッケージの読み込み
 ```r
 library(readr)
-library(ClusterProfiler)
+library(clusterProfiler)
 library(org.At.tair.db)
 ```
 * 解析対象タンパク質の読み込み
