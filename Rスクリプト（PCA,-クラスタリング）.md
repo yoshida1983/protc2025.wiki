@@ -50,7 +50,7 @@ write.csv(merged, file = "merged_proteome.csv", row.names = FALSE)
 ## Venn図でサンプル間比較
 * パッケージの読み込み
 ```r
-library(VennDIagram)
+library(VennDiagram)
 ```
 * サンプルごとのタンパク質をそれぞれ指定（Score > 0）
 ```r
