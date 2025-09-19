@@ -7,6 +7,7 @@
 * サンプルごとの一覧AGIコード表（一列）を、新しいシートにコピー＆ペースト、csvとして保存
 * Rで扱うフォルダ（ディレクトリ）にカット（またはコピー）＆ペースト
 
+* [AGIコード変換](https://docs.google.com/spreadsheets/d/1HlHEoXRvvepjqxDQ2cA06H0lRb_jZDGn/edit?usp=share_link&ouid=103764082179146062462&rtpof=true&sd=true)
 ## RStudioに移動
 * ディレクトリの確認
 ```r
