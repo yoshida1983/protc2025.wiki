@@ -47,7 +47,7 @@ head(universe_bg)
 * enrichGOの実行
 ```r
 ego <- enrichGO(
-  gene          = genes_of_interest,
+  gene          = proteins_of_interest,
   universe      = universe_bg,       # 背景（指定しない場合は全遺伝子が背景）
   OrgDb         = org.At.tair.db,
   keyType       = "TAIR",            # AGIコードを使う
