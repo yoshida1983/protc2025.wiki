@@ -22,4 +22,4 @@
 ![clustering1](https://github.com/yoshida1983/protc2025/blob/main/Clustering1.png)
 
 **階層クラスタリング**（2回以上検出）<br>
-![clustering2](url)
+![clustering2](https://github.com/yoshida1983/protc2025/blob/main/Clustering2.png)
