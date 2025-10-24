@@ -28,4 +28,4 @@
 * clusterProfilerを用い、それぞれ細胞内局在（Cellular Component [CC]）で解析
 
 **GO解析**（A1）<br>
-![GO_A1](url)
+![GO_A1](https://github.com/yoshida1983/protc2025/blob/main/GOCC_A1.png)
