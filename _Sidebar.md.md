@@ -7,3 +7,4 @@
   - [実習GO](https://github.com/yoshida1983/protc2025/wiki/R%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%EF%BC%88GO%EF%BC%89)
 - [演習問題](https://github.com/yoshida1983/protc2025/wiki/%E6%BC%94%E7%BF%92%E5%95%8F%E9%A1%8C)
 - [発展演習](https://github.com/yoshida1983/protc2025/wiki/%E7%99%BA%E5%B1%95%E6%BC%94%E7%BF%92)
+- [再測定結果・解答例](url)
