@@ -25,7 +25,7 @@
 ![clustering2](https://github.com/yoshida1983/protc2025/blob/main/Clustering2.png)
 
 ## GO解析解答例
-* clusterProfilerを用い、それぞれ細胞内局在（Cellular Component [CC]）で解析
+* clusterProfilerを用い、それぞれ細胞内局在（Cellular Component [CC]）で解析。
 
 **GO解析**（A1）<br>
 ![GO_A1](https://github.com/yoshida1983/protc2025/blob/main/GOCC_A1.png)
