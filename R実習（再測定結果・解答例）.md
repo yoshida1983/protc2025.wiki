@@ -16,4 +16,8 @@
 ![Venn](https://github.com/yoshida1983/protc2025/blob/main/Venn.png)
 
 **PCA**<br>
-![PCA](url)
+![PCA](https://github.com/yoshida1983/protc2025/blob/main/PCA.png)
+
+**階層クラスタリング**<br>
+![alt](url)
+![alt](url)
