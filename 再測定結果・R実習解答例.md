@@ -18,8 +18,14 @@
 **PCA**<br>
 ![PCA](https://github.com/yoshida1983/protc2025/blob/main/PCA.png)
 
-**階層クラスタリング**<br>
+**階層的クラスタリング**<br>
 ![clustering1](https://github.com/yoshida1983/protc2025/blob/main/Clustering1.png)
 
-**階層クラスタリング**（2回以上検出）<br>
+**階層的クラスタリング**（2回以上検出）<br>
 ![clustering2](https://github.com/yoshida1983/protc2025/blob/main/Clustering2.png)
+
+## GO解析解答例
+* clusterProfilerを用い、それぞれ細胞内局在（Cellular Component [CC]）で解析
+
+**GO解析**（A1）<br>
+![GO_A1](url)
