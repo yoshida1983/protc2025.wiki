@@ -48,6 +48,9 @@
 ## 受講生アンケート
 * [アンケート](https://docs.google.com/forms/d/e/1FAIpQLSc_QMGiCLh0u_5bIUlz9GGwf6W1YSc7d7yVf3BV4ndxC7b0Ng/viewform?usp=sharing&ouid=103764082179146062462)
 
+## 再測定結果・解答例
+* [再測定結果・解答例](https://github.com/yoshida1983/protc2025/wiki/%E5%86%8D%E6%B8%AC%E5%AE%9A%E7%B5%90%E6%9E%9C%E3%83%BBR%E5%AE%9F%E7%BF%92%E8%A7%A3%E7%AD%94%E4%BE%8B)
+
 ## 参考文献／リンク／教材
 ### 参考文献
 * [Larance, M., Lamond, A. Multidimensional proteomics for cell biology. Nat Rev Mol Cell Biol 16, 269–280 (2015).](https://doi.org/10.1038/nrm3970)
