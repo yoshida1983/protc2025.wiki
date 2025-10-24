@@ -12,4 +12,4 @@
 * 再測定結果について、実習で行ったデータ解析を適用した場合の、解答例。
 
 **ベン図**（サンプル1～4と、A班のサンプル5について解析）<br>
-![Venn](url)
+![Venn](https://github.com/yoshida1983/protc2025/blob/main/Venn.png)
