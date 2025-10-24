@@ -4,4 +4,6 @@
 **再測定結果**<br>
 ![再測定結果](https://github.com/yoshida1983/protc2025/blob/main/%E5%86%8D%E6%B8%AC%E5%AE%9A%E3%81%BE%E3%81%A8%E3%82%81.png)
 
-* 再測定データ（Mascot検索結果） [リンク](url)
+* 再測定データ（Mascot検索結果；計8つの.csvファイルをまとめた.xlsファイル）[リンク](https://docs.google.com/spreadsheets/d/1VYfspxFQv6lKqqQ8McAtGWcgD26_ppRq/edit?usp=sharing&ouid=103764082179146062462&rtpof=true&sd=true)<br>
+受講生のみ、共有の Google ドライブにアクセス可能です。<br>
+アクセスができない受講生で、個別にデータの取得を希望される場合は、事務局までご相談ください。
