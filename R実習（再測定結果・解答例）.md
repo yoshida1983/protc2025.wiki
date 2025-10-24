@@ -4,4 +4,4 @@
 **再測定結果**<br>
 ![再測定結果](https://github.com/yoshida1983/protc2025/blob/main/%E5%86%8D%E6%B8%AC%E5%AE%9A%E3%81%BE%E3%81%A8%E3%82%81.png)
 
-![alt](url)
+* 再測定データ（Mascot検索結果） [リンク](url)
