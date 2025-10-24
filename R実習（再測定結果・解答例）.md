@@ -19,5 +19,7 @@
 ![PCA](https://github.com/yoshida1983/protc2025/blob/main/PCA.png)
 
 **階層クラスタリング**<br>
-![alt](url)
-![alt](url)
+![clustering1](url)
+
+**階層クラスタリング**（2回以上検出）<br>
+![clustering2](url)
